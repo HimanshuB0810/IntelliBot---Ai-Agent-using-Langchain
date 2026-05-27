@@ -16,30 +16,6 @@ IntelliBot functions by establishing an autonomous execution loop driven by nati
 3. **Parallel Schema Validations**: Arguments intended for custom tools undergo strict data typing and parameter constraints enforced by structural **Pydantic** parameter configurations.
 4. **Context Injection & Execution Assembly**: Executed API and wrapper payloads are returned to the agent context workspace, where the engine compiles the final analytical answer.
 
-
-```
-
-```text
-SUCCESS: Updated tool-calling-focused README-v2.md generated successfully.
-
-
-```
-
-+------------------+         +----------------------------+         +------------------------+
-|                  |  Input  |                            |  Plan   |                        |
-|  Streamlit UI    |-------->|    LangChain Agent Core    |-------->|  Agent Executor Loop   |
-| (Terminal Panel) |<--------| (Gemini Native Tool Calls) |<--------| (Structured Arguments) |
-|                  | Output  |                            | Context |                        |
-+------------------+         +----------------------------+         +------------------------+
-|
-+----------------------------+----------------------------+
-|             |              |              |             |
-v             v              v              v             v
-[DuckDuckGo] [WeatherStack] [ExchangeRate]  [Wikipedia]   [LLMMathChain]
-Web Search     Real-Time API   Currency Pair  Knowledge Base  Exact Calc
-
-```
-
 ---
 
 ## 🛠️ Integrated Agent Tooling System
